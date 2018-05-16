@@ -1,1 +1,1 @@
-Welcome to the smart-home wiki!
+Hi! Lots to cover, so let's get right to it. 😎
