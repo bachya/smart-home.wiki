@@ -1,0 +1,23 @@
+[**Home**](https://github.com/bachya/smart-home/wiki)
+
+**Components**
+- [Hardware and Infrastructure](Hardware)
+
+**Sections**
+- Home
+- Automation Controls
+- Cameras
+- Front Door
+- Garage
+- Guest Bedroom
+- Living Room
+- Kitchen
+- Master Bedroom
+- Office
+- Outdoors
+- Systems
+
+**Automation Architecture**
+- The App
+- The Automation
+- The Automation Feature
