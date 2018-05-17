@@ -66,7 +66,7 @@ Slytherin is hanging out at the moment; eventually, I intend to make it a perfec
 * [SimpliSafe Wireless Home Security System](https://www.amazon.com/SimpliSafe-Wireless-Security-Command-Bravo/dp/B001PBYQHG/ref=sr_1_1?ie=UTF8&qid=1526513600&sr=8-1&keywords=simplisafe)
 * [Sonoff Basic (x2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-basic)
 * [Sonos CONNECT:AMP](https://www.amazon.com/Sonos-CONNECT-Wireless-Amplifier-Streaming/dp/B001CROHU4/ref=sr_1_3?ie=UTF8&qid=1526601314&sr=8-3&keywords=sonos+amp&dpID=41BbKL2uKbL&preST=_SY300_QL70_&dpSrc=srch)
-* [Sonos PLAYBAR](https://www.amazon.com/Sonos-PLAYBAR-Soundbar-Wireless-Streaming/dp/B00AEMGGU2/ref=sr_1_3?s=electronics&ie=UTF8&qid=1526601342&sr=1-3&keywords=sonos+playbar&dpID=31xjXasI6NL&preST=_SY300_QL70_&dpSrc=srch_
+* [Sonos PLAYBAR](https://www.amazon.com/Sonos-PLAYBAR-Soundbar-Wireless-Streaming/dp/B00AEMGGU2/ref=sr_1_3?s=electronics&ie=UTF8&qid=1526601342&sr=1-3&keywords=sonos+playbar&dpID=31xjXasI6NL&preST=_SY300_QL70_&dpSrc=srch)
 * [Sonos Play:1](https://www.amazon.com/Original-Sonos-Play-Wireless-Streaming/dp/B00EWCUK1Q/ref=sr_1_3?s=electronics&ie=UTF8&qid=1526601365&sr=1-3&keywords=sonos+play+1&dpID=51Yu8U7eneL&preST=_SY300_QL70_&dpSrc=srch)
 * [Sony Playstation 4](https://www.amazon.com/PlayStation-4-Slim-1TB-Console/dp/B071CV8CG2/ref=sr_1_1?s=electronics&ie=UTF8&qid=1526514151&sr=1-1&keywords=playstation+4)
 * [Ubiquiti Networks 8-Port UniFi Switch](https://www.amazon.com/gp/product/B01DKXT4CI/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
