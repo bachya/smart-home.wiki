@@ -49,6 +49,8 @@ Slytherin is hanging out at the moment; eventually, I intend to make it a perfec
 * [Aeotec Smart Switch 6](https://www.amazon.com/gp/product/B00VQISOCG/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Aeotec Z-Stick Gen5](https://www.amazon.com/gp/product/B00X0AWA6E/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Automatic PRO AUT-350 Connected Car OBD II Adapter](https://www.amazon.com/Automatic-Connected-Realtime-Diagnostics-Detection/dp/B01JRBQ9PC/ref=sr_1_1_sspa?ie=UTF8&qid=1526513687&sr=8-1-spons&keywords=automatic+pro&psc=1)
+* [Belkin WeMo Mini Smart Plug](https://www.amazon.com/Smart-Wi-Fi-Enabled-Google-Assistant/dp/B01NBI0A6R/ref=sr_1_3?s=lamps-light&ie=UTF8&qid=1526513952&sr=1-3&keywords=wemo+smart+plug)
+* [Belkin WeMo Switch Smart Plug](https://www.amazon.com/WeMo-Switch-Smart-Works-Alexa/dp/B00BB2MMNE/ref=sr_1_9?s=lamps-light&ie=UTF8&qid=1526513952&sr=1-9&keywords=wemo+smart+plug)
 * [Chamberlain MyQ Smart Garage Door Hub](https://www.amazon.com/Smart-Garage-Opener-Chamberlain-MYQ-G0301/dp/B075H7Z5L8/ref=sr_1_1?s=lawn-garden&ie=UTF8&qid=1526513771&sr=8-1&keywords=chamberlain+myq)
 * Custom-built Home Theater PC
 * [GE Z-Wave Plus Smart Switches (x4)](https://www.amazon.com/gp/product/B01M1AHC3R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
@@ -64,8 +66,6 @@ Slytherin is hanging out at the moment; eventually, I intend to make it a perfec
 * [Ubiquiti Unifi Cloud Key](https://www.amazon.com/gp/product/B017T2QB22/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Ubiquiti Networks UAP-AC-PRO-E Access Point (x2)](https://www.amazon.com/gp/product/B079DSW6XX/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Ubiquiti Unifi Security Gateway (USG)](https://www.amazon.com/gp/product/B00LV8YZLK/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
-* [Wemo Mini Smart Plug](https://www.amazon.com/Smart-Wi-Fi-Enabled-Google-Assistant/dp/B01NBI0A6R/ref=sr_1_3?s=lamps-light&ie=UTF8&qid=1526513952&sr=1-3&keywords=wemo+smart+plug)
-* [WeMo Switch Smart Plug](https://www.amazon.com/WeMo-Switch-Smart-Works-Alexa/dp/B00BB2MMNE/ref=sr_1_9?s=lamps-light&ie=UTF8&qid=1526513952&sr=1-9&keywords=wemo+smart+plug)
 * [Wemos D1 Mini ESP8266 Microcontroller](https://wiki.wemos.cc/products:d1:d1_mini) (a home-brewed temperature/humidity/pressure sensor)
 * [Wyze Cam 1080p HD Indoor Wireless Smart Home Camera](https://www.amazon.com/gp/product/B076H3SRXG/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) 
 * [Xiaomi Mi Flora Plant Sensor (x2)](https://www.aliexpress.com/item/English-Version-Xiaomi-Mi-Flora-Monitor-Digital-Grass-Flower-Care-Soil-Water-Light-Smart-Tester/32816679268.html?src=google&albslr=221245084&isdl=y&aff_short_key=UneMJZVf&source=%7Bifdyn:dyn%7D%7Bifpla:pla%7D%7Bifdbm:DBM&albch=DID%7D&src=google&albch=shopping&acnt=708-803-3821&isdl=y&albcp=653153647&albag=34728528644&slnk=&trgt=68416666751&plac=&crea=en32816679268&netw=g&device=c&mtctp=&aff_platform=google&gclid=Cj0KCQjwre_XBRDVARIsAPf7zZgej3wxQmuaSAMS9NPkDYp1JkSBK0r_j4Uv5J99G4j-FbC4pgmmNLEaAjfMEALw_wcB&gclsrc=aw.ds)
