@@ -2,8 +2,9 @@
 
 **Components**
 - [Hardware and Infrastructure](Hardware)
+- Network Diagram
 
-**Sections**
+**Home Assistant Tabs**
 - Home
 - Automation Controls
 - Cameras
@@ -21,3 +22,6 @@
 - The App
 - The Automation
 - The Automation Feature
+
+**Misc.**
+- Smart Fireplace
