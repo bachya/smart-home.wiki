@@ -1,6 +1,6 @@
 # Infrastructure
 
-My smart home lives on a series of 5 Raspberry Pi 3s, each with a 32 GB mini SD card. Because I'm a child of the late 90s, of course, each Raspberry Pi is named after a school house from the [Harry Potter](https://en.wikipedia.org/wiki/Harry_Potter) franchise. ⚡️
+My smart home lives on a series of 5 Raspberry Pi 3s, each with a 32 GB mini SD card. Of course, because I'm a child of the late 90s, each Raspberry Pi is named after a school house from the [Harry Potter](https://en.wikipedia.org/wiki/Harry_Potter) franchise. ⚡️
 
 ## Durmstrang
 
@@ -17,7 +17,6 @@ Gryffindor is the brave workhorse of my smart home. It runs:
 * [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): programmatic control of Docker containers
 * [Home Assistant](https://www.home-assistant.io/): home control
 * [NGINX](https://www.nginx.com/): reverse proxying from the world into these various systems.
-* [Pi-hole](https://github.com/pi-hole/pi-hole): network-wide ad blocking
 
 Gryffindor has a [Aeotec Z-Stick Gen5](https://www.amazon.com/gp/product/B00X0AWA6E/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) to manage all of its Z-Wave communication.
 
@@ -30,6 +29,7 @@ Hufflepuff is the every-man server that runs various utilities:
 * iBeacon: a customized Docker container that runs an iBeacon server
 * [Mosquitto](https://mosquitto.org/): local, private MQTT broker
 * [NGINX](https://www.nginx.com/): reverse proxying to my various services
+* [Pi-hole](https://github.com/pi-hole/pi-hole): network-wide ad blocking
 * [plantgateway](https://github.com/ChristianKuehnel/plantgateway): MQTT hub for Xiaomi Mi Flora plant sensors
 
 ## Ravenclaw
