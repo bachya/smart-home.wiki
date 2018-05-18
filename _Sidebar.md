@@ -9,7 +9,7 @@
 - Automation Controls
 - Cameras
 - Front Door
-- Garage
+- [Garage](Garage)
 - [Guest Bedroom](Guest-Bedroom)
 - Living Room
 - [Kitchen](Kitchen)
