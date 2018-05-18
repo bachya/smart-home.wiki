@@ -10,7 +10,7 @@
 - Cameras
 - Front Door
 - Garage
-- Guest Bedroom
+- [Guest Bedroom](Guest Bedroom)
 - Living Room
 - [Kitchen](Kitchen)
 - [Master Bedroom](Master-Bedroom)
