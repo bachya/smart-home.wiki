@@ -5,7 +5,7 @@
 - [Network Diagram](Network-Diagram)
 
 **Home Assistant Tabs**
-- Home
+- [Home](Home-(Default))
 - Automation Controls
 - Cameras
 - Front Door
