@@ -27,7 +27,7 @@ With this card, we have access to the salt lamp on my bedside table (made possib
 
 **Purpose:**
 
-This card shows a single climate sensor (built with a [Wemos D1 Mini](https://wiki.wemos.cc/products:d1:d1_mini) and [a BME280 temperature/humidity/pressure sensor](https://www.bosch-sensortec.com/bst/products/all_products/bme280), all running [Tasmota](https://github.com/arendst/Sonoff-Tasmota)). In addition to providing climate information on the master bedroom outright, these values are used to calculate [average temperature and average humidity](Home-(Default)#climate).
+This card shows a single climate sensor (built with a [Wemos D1 Mini](https://wiki.wemos.cc/products:d1:d1_mini) and [a BME280 temperature/humidity/pressure sensor](https://www.bosch-sensortec.com/bst/products/all_products/bme280) running [Tasmota](https://github.com/arendst/Sonoff-Tasmota)). In addition to providing climate information on the master bedroom outright, these values are used to calculate [average temperature and average humidity](Home-(Default)#climate).
 
 **Relevant Items:**
 
