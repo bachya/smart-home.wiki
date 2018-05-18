@@ -24,4 +24,4 @@
 - The Automation Feature
 
 **Misc.**
-- Smart Fireplace (Smart-Fireplace)
+- [Smart Fireplace](Smart-Fireplace)
