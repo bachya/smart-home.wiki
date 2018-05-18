@@ -1,6 +1,6 @@
 I made my fireplace smart primarily through the help of this guide: http://thedataist.com/off-topic-how-to-automate-your-gas-fireplace/ (thanks, Charles!) I ended up with a wiring setup like this:
 
-[[res/fireplace-diagram.png]]
+[[img/fireplace-diagram.png]]
 
 One key thing I didn't care for, however, was splicing wires – if we sell this house someday, I want to be able to cleanly reverse my work. So, instead of splicing, I chose to use male and female spade lugs to connect to similar such connections under the fireplace.
 
@@ -14,7 +14,7 @@ In short:
 
 Here's a quick photo:
 
-[[res/fireplace.png]]
+[[img/fireplace.png]]
 
 Here's a full list of parts I bought for this project:
 
