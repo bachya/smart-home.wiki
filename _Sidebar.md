@@ -12,7 +12,7 @@
 - Garage
 - Guest Bedroom
 - Living Room
-- Kitchen
+- [Kitchen](Kitchen)
 - [Master Bedroom](Master-Bedroom)
 - Office
 - Outdoors
