@@ -1,4 +1,4 @@
-# Home (Default)
+# Home Assistant Tab: Home
 
 [[ img/home.png ]]
 
