@@ -13,7 +13,7 @@
 - Guest Bedroom
 - Living Room
 - Kitchen
-- Master Bedroom
+- [Master Bedroom](Master-Bedroom)
 - Office
 - Outdoors
 - Systems
