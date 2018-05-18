@@ -24,17 +24,6 @@ A taste!
 ![Living Room Screenshot](https://github.com/bachya/smart-home/raw/master/img/home-screenshot-3.png)
 ![Automation Control Screenshot](https://github.com/bachya/smart-home/raw/master/img/home-screenshot-4.png)
 
-# Documentation
-
-Check out the [wiki](https://github.com/bachya/smart-home/wiki) for a lot of
-documentation on:
-
-* Software
-* Hardware
-* Automation Architecture
-* DevOps
-* more!
-
 # Contact
 
 Questions? Please reach out as needed! I'm available on [Twitter](https://twitter.com/bachya)
