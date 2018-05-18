@@ -2,7 +2,7 @@
 
 **Components**
 - [Hardware and Infrastructure](Hardware)
-- Network Diagram
+- [Network Diagram](Network-Diagram)
 
 **Home Assistant Tabs**
 - Home

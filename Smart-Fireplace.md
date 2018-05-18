@@ -1,4 +1,4 @@
-I made my fireplace smart primarily through the help of this guide: http://thedataist.com/off-topic-how-to-automate-your-gas-fireplace/ (thanks, Charles!) I ended up with a wiring setup like this:
+I made my fireplace smart primarily through the help of this guide: http://thedataist.com/off-topic-how-to-automate-your-gas-fireplace/ (thanks, Charles!). I ended up with a wiring setup like this:
 
 [[img/fireplace-diagram.png]]
 
