@@ -16,7 +16,7 @@
 - [Master Bedroom](Master-Bedroom)
 - Office
 - Outdoors
-- Systems
+- [Systems](Systems)
 
 **Automation Architecture**
 - The App
