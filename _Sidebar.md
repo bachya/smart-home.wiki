@@ -7,7 +7,7 @@
 **Home Assistant Tabs**
 - [Home](Home-(Default))
 - [Automation Controls](Automation-Controls)
-- Cameras
+- [Cameras](Cameras)
 - Front Door
 - [Garage](Garage)
 - [Guest Bedroom](Guest-Bedroom)
