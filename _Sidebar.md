@@ -6,7 +6,7 @@
 
 **Home Assistant Tabs**
 - [Home](Home-(Default))
-- Automation Controls
+- [Automation Controls](Automation-Controls)
 - Cameras
 - Front Door
 - [Garage](Garage)
