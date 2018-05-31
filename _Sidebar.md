@@ -23,5 +23,9 @@
 - The Automation
 - The Automation Feature
 
+**Non-UI Interactions**
+- Alexa
+- Workflow
+
 **Misc.**
 - [Smart Fireplace](Smart-Fireplace)
