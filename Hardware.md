@@ -1,48 +1,64 @@
 # Infrastructure
 
-My smart home lives on a series of 5 Raspberry Pi 3s, each with a 32 GB mini SD card. Of course, because I'm a child of the late 90s, each Raspberry Pi is named after a school house from the [Harry Potter](https://en.wikipedia.org/wiki/Harry_Potter) franchise. ⚡️
+My smart home lives primarily on an Intel NUC i5 (`Hub`). I have a series of 5 Raspberry Pi 3s (each with a 32 GB mini SD card) that previously ran these services; with `Hub` in place, they're currently waiting assignment to their next project.
+
+Of course, because I'm a child of the late 90s, each Raspberry Pi is named after a school house from the [Harry Potter](https://en.wikipedia.org/wiki/Harry_Potter) franchise. ⚡️
+
+## Hub
+
+`Hub` is the workhorse of the group and runs all of my major services (each as an independent Docker container):
+
+* [Home Assistant](http://home-assistant.io): the primary home automation software
+* [AppDaemon](https://appdaemon.readthedocs.io/en/latest/): Home Assistant-friendly automation in pure Python
+* [Dasher](https://github.com/maddox/dasher): a service allowing Amazon Dash buttons to interact with the system
+* [Glances](https://nicolargo.github.io/glances/): system monitoring and stats
+* [Grafana](https://grafana.com/): data visualization and analytics
+* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): RESTful services to interact with Docker containers
+* iBeacon: a container that allows my hub to act as an iBeacon for presence detection
+* [Mosquitto](https://mosquitto.org/): an MQTT broker for fast, friendly service communication
+* [NGINX](https://www.nginx.com/): a fast, secure web server behind which the other services live
+
+How these containers are built, interact with one another, etc. can be found in the [docker-compose.yaml](https://github.com/bachya/smart-home/blob/master/docker-compose.yml) file.
+
+`Hub` has two additional hardware peripherals:
+
+* [Aeotec Smart Switch 6](https://www.amazon.com/gp/product/B00VQISOCG/ref=oh_aui_search_detailpage?ie=UTF8&psc=1): allows `Hub` to interact with Z-Wave devices
+* [IOGEAR Bluetooth 4.0 USB Micro Adapter](https://www.amazon.com/gp/product/B007GFX0PY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1): extends `Hub`'s Bluetooth range further than the onboard Bluetooth adapter
 
 ## Durmstrang
 
-Durmstrang is the VPN of the group:
+`Durmstrang` is currently awaiting assignment; bare-bones, it runs:
 
-* [PiVPN](http://www.pivpn.io/): self-explanatory
+* [Glances](https://nicolargo.github.io/glances/): system monitoring and stats
+* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): RESTful services to interact with Docker containers
 
 ## Gryffindor
 
-Gryffindor is the brave workhorse of my smart home. It runs:
+`Gryffindor` is currently awaiting assignment; bare-bones, it runs:
 
-* [AppDaemon](https://appdaemon.readthedocs.io/): home automation
-* [Glances](https://github.com/nicolargo/glances): Raspberry Pi system monitoring 
-* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): programmatic control of Docker containers
-* [Home Assistant](https://www.home-assistant.io/): home control
-* [NGINX](https://www.nginx.com/): reverse proxying from the world into these various systems.
-
-Gryffindor has a [Aeotec Z-Stick Gen5](https://www.amazon.com/gp/product/B00X0AWA6E/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) to manage all of its Z-Wave communication.
+* [Glances](https://nicolargo.github.io/glances/): system monitoring and stats
+* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): RESTful services to interact with Docker containers
 
 ## Hufflepuff
 
-Hufflepuff is the every-man server that runs various utilities:
+`Hufflepuff` is currently awaiting assignment; bare-bones, it runs:
 
-* [Glances](https://github.com/nicolargo/glances): Raspberry Pi system monitoring 
-* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): smart control of Docker containers
-* iBeacon: a customized Docker container that runs an iBeacon server
-* [Mosquitto](https://mosquitto.org/): local, private MQTT broker
-* [NGINX](https://www.nginx.com/): reverse proxying to my various services
-* [Pi-hole](https://github.com/pi-hole/pi-hole): network-wide ad blocking
-* [plantgateway](https://github.com/ChristianKuehnel/plantgateway): MQTT hub for Xiaomi Mi Flora plant sensors
+* [Glances](https://nicolargo.github.io/glances/): system monitoring and stats
+* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): RESTful services to interact with Docker containers
 
 ## Ravenclaw
 
-Ravenclaw is where my parents' Home Assistant instance runs. Aren't I a good son?
+`Ravenclaw` is currently awaiting assignment; bare-bones, it runs:
 
-* [Glances](https://github.com/nicolargo/glances): Raspberry Pi system monitoring 
-* [Home Assistant](https://www.home-assistant.io/): home control
-* [NGINX](https://www.nginx.com/): reverse proxying from the world into these various systems.
+* [Glances](https://nicolargo.github.io/glances/): system monitoring and stats
+* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): RESTful services to interact with Docker containers
 
 ## Slytherin
 
-Slytherin is hanging out at the moment; eventually, I intend to make it a perfect copy of Gryffindor (as a fallback in case Gryffindor goes down).
+`Slytherin` is currently awaiting assignment; bare-bones, it runs:
+
+* [Glances](https://nicolargo.github.io/glances/): system monitoring and stats
+* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): RESTful services to interact with Docker containers
 
 # Smart Hardware
 
@@ -55,7 +71,8 @@ Slytherin is hanging out at the moment; eventually, I intend to make it a perfec
 * [Belkin WeMo Switch Smart Plug](https://www.amazon.com/WeMo-Switch-Smart-Works-Alexa/dp/B00BB2MMNE/ref=sr_1_9?s=lamps-light&ie=UTF8&qid=1526513952&sr=1-9&keywords=wemo+smart+plug)
 * [Chamberlain MyQ Smart Garage Door Hub](https://www.amazon.com/Smart-Garage-Opener-Chamberlain-MYQ-G0301/dp/B075H7Z5L8/ref=sr_1_1?s=lawn-garden&ie=UTF8&qid=1526513771&sr=8-1&keywords=chamberlain+myq)
 * Custom-built Home Theater PC
-* [GE Z-Wave Plus Smart Switches (x4)](https://www.amazon.com/gp/product/B01M1AHC3R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* [GE Z-Wave Plus Smart Switches](https://www.amazon.com/gp/product/B01M1AHC3R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* [IOGEAR Bluetooth 4.0 USB Micro Adapter](https://www.amazon.com/gp/product/B007GFX0PY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Logitech Harmony Hub](https://www.amazon.com/gp/product/B079FYG5TC/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 * [Nest Learning Thermostat](https://www.amazon.com/Nest-Thermostat-Temperature-Stainless-Generation/dp/B0131RG6VK/ref=sr_1_3?s=hi&ie=UTF8&qid=1526513546&sr=1-3&keywords=nest+thermostat)
 * [RainMachine Touch HD-12 Irrigation Controller](https://www.amazon.com/RainMachine-HD-12-Independent-Irrigation-Controller/dp/B00CT5PNBU)
