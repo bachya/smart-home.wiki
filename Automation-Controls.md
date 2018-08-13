@@ -1,6 +1,6 @@
 # Home Assistant Tab: Automation Controls
 
-[[ img/automation-controls.png ]]
+[[ img/automation-controls-new.png ]]
 
 # Purpose
 
