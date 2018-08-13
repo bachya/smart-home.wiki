@@ -64,14 +64,14 @@ How these containers are built, interact with one another, etc. can be found in 
 
 * [Aeotec Smart Switch 6](https://www.amazon.com/gp/product/B00VQISOCG/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Aeotec Z-Stick Gen5](https://www.amazon.com/gp/product/B00X0AWA6E/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
-* [Amazon Echo Dot (x2)](https://www.amazon.com/Amazon-Echo-Dot-Portable-Bluetooth-Speaker-with-Alexa-Black/dp/B01DFKC2SO)
+* [Amazon Echo Dot (x3)](https://www.amazon.com/Amazon-Echo-Dot-Portable-Bluetooth-Speaker-with-Alexa-Black/dp/B01DFKC2SO)
 * [Anker Roav VIVA (Alexa-Enabled 2-Port USB Car Charger)](https://www.amazon.com/gp/product/B079FYG5TC/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 * [Automatic PRO AUT-350 Connected Car OBD II Adapter](https://www.amazon.com/Automatic-Connected-Realtime-Diagnostics-Detection/dp/B01JRBQ9PC/ref=sr_1_1_sspa?ie=UTF8&qid=1526513687&sr=8-1-spons&keywords=automatic+pro&psc=1)
 * [Belkin WeMo Mini Smart Plug](https://www.amazon.com/Smart-Wi-Fi-Enabled-Google-Assistant/dp/B01NBI0A6R/ref=sr_1_3?s=lamps-light&ie=UTF8&qid=1526513952&sr=1-3&keywords=wemo+smart+plug)
 * [Belkin WeMo Switch Smart Plug](https://www.amazon.com/WeMo-Switch-Smart-Works-Alexa/dp/B00BB2MMNE/ref=sr_1_9?s=lamps-light&ie=UTF8&qid=1526513952&sr=1-9&keywords=wemo+smart+plug)
 * [Chamberlain MyQ Smart Garage Door Hub](https://www.amazon.com/Smart-Garage-Opener-Chamberlain-MYQ-G0301/dp/B075H7Z5L8/ref=sr_1_1?s=lawn-garden&ie=UTF8&qid=1526513771&sr=8-1&keywords=chamberlain+myq)
 * Custom-built Home Theater PC
-* [GE Z-Wave Plus Smart Switches](https://www.amazon.com/gp/product/B01M1AHC3R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* [GE Z-Wave Plus Smart Switches (x6)](https://www.amazon.com/gp/product/B01M1AHC3R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [IOGEAR Bluetooth 4.0 USB Micro Adapter](https://www.amazon.com/gp/product/B007GFX0PY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Logitech Harmony Hub](https://www.amazon.com/gp/product/B079FYG5TC/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 * [Nest Learning Thermostat](https://www.amazon.com/Nest-Thermostat-Temperature-Stainless-Generation/dp/B0131RG6VK/ref=sr_1_3?s=hi&ie=UTF8&qid=1526513546&sr=1-3&keywords=nest+thermostat)
