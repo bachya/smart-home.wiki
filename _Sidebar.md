@@ -2,6 +2,7 @@
 
 **Components**
 - [Hardware and Infrastructure](Hardware)
+- Outdoor Cantina Lights
 - [Smart Fireplace](Smart-Fireplace)
 
 **Home Assistant Tabs**
