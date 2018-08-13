@@ -2,6 +2,7 @@
 
 **Components**
 - [Hardware and Infrastructure](Hardware)
+- [Smart Fireplace](Smart-Fireplace)
 
 **Home Assistant Tabs**
 - [Home](Home-(Default))
@@ -25,6 +26,3 @@
 **Non-UI Interactions**
 - Alexa
 - Workflow
-
-**Misc.**
-- [Smart Fireplace](Smart-Fireplace)
