@@ -1,6 +1,6 @@
 # Home Assistant Tab: Cameras
 
-[[ img/cameras.png ]]
+[[ img/cameras-new.png ]]
 
 # Purpose
 
@@ -8,4 +8,5 @@ This tab displays all of our cameras in one spot; they are displayed elsewhere, 
 
 **Relevant Items:**
 
-* [Security Package](https://github.com/bachya/smart-home/blob/master/conf/home-assistant/conf/packages/security.yaml)
+* [Cameras Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/security.yaml)
+* [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
