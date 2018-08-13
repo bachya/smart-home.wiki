@@ -1,28 +1,22 @@
-# My Smart Home
+# Aaron's Smart Home ⭐
 
-This wiki contains documentation on my smart home. Primary software include:
+[[ img/default.png ]]
 
-* [Home Assistant](https://www.home-assistant.io/): home control
-* [AppDaemon](https://appdaemon.readthedocs.io/): home automation
+This repository contains (almost) everything needed to run my smart home. I
+make the details freely available in the hope that other home automation
+enthusiasts might find value.
 
-On top of these, I use:
+I use an Intel NUC i5 with the following apps running as Docker containers:
 
-* [Mosquitto](https://mosquitto.org/): local, private MQTT broker
-* [NGINX](https://www.nginx.com/): reverse proxying to my various services
-* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): smart control of Docker containers
-* [plantgateway](https://github.com/ChristianKuehnel/plantgateway): MQTT hub for Xiaomi Mi Flora plant sensors
-
-All software run on a cluster of Raspberry Pis (with each software living in
-its own Dockerized environment).
-
-# Screenshots
-
-A taste!
-
-[[ img/home-screenshot-1.png ]]
-[[ img/home-screenshot-2.png ]]
-[[ img/home-screenshot-3.png ]]
-[[ img/home-screenshot-4.png ]]
+* [Home Assistant](http://home-assistant.io): the primary home automation software
+* [AppDaemon](https://appdaemon.readthedocs.io/en/latest/): Home Assistant-friendly automation in pure Python
+* [Dasher](https://github.com/maddox/dasher): a service allowing Amazon Dash buttons to interact with the system
+* [Glances](https://nicolargo.github.io/glances/): system monitoring and stats
+* [Grafana](https://grafana.com/): data visualization and analytics
+* [ha-dockermon](https://github.com/philhawthorne/ha-dockermon): RESTful services to interact with Docker containers
+* iBeacon: a container that allows my hub to act as an iBeacon for presence detection
+* [Mosquitto](https://mosquitto.org/): an MQTT broker for fast, friendly service communication
+* [NGINX](https://www.nginx.com/): a fast, secure web server behind which the other services live
 
 # Contact
 
