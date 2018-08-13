@@ -13,3 +13,4 @@ Constraints can be defined for an entire automation or feature by feature. More 
 * [A list of all feature constraints](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/input-booleans/feature-constraints.yaml) – note that this file is generated through [`bin/constraints`](https://github.com/bachya/smart-home/blob/master/bin/constraints)
 * Example: check out [the constraints listed in the `cameras` AppDaemon package](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/cameras.yaml)
 * [The `Feature` object](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/automation.py)
+* [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
