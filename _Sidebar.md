@@ -9,7 +9,7 @@
 - [Home](Home-(Default))
 - [Automation Controls](Automation-Controls)
 - [Cameras](Cameras)
-- Front Door
+- [Front Door](Front-Door)
 - [Garage](Garage)
 - [Guest Bedroom](Guest-Bedroom)
 - Living Room
