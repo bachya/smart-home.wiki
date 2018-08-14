@@ -17,3 +17,4 @@ We put a Yi Home 1080p Camera here, as well. Still working on how to not freak o
 **Relevant Items:**
 
 * [Cameras Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/cameras.yaml)
+* [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
