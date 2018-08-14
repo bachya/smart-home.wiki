@@ -45,7 +45,7 @@ My first integration! We integrate with our various RainMachine programs and zon
 
 **Relevant Items:**
 
-* [https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/sprinkler_system.yaml)
+* [Sprinkler System Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/sprinkler_system.yaml)
 * [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
 
 ## Trash
