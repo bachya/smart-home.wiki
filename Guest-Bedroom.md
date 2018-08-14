@@ -1,6 +1,6 @@
 # Home Assistant Tab: Guest Bedroom
 
-[[ img/guest-bedroom.png ]]
+[[ img/guest-bedroom-new.png ]]
 
 # Purpose
 
@@ -16,4 +16,4 @@ We put a Yi Home 1080p Camera here, as well. Still working on how to not freak o
 
 **Relevant Items:**
 
-* [Security Package](https://github.com/bachya/smart-home/blob/master/conf/home-assistant/conf/packages/security.yaml)
+* [Cameras Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/cameras.yaml)
