@@ -1,6 +1,6 @@
 # Home Assistant Tab: Kitchen
 
-[[ img/kitchen.png ]]
+[[ img/kitchen-new.png ]]
 
 # Purpose
 
@@ -20,8 +20,9 @@ This card gives us access to the Z-Wave lock on our fire door (the door to the g
 
 **Relevant Items:**
 
-* [Security Package](https://github.com/bachya/smart-home/blob/master/conf/home-assistant/conf/packages/security.yaml)
-* [Security Managers and Automations](https://github.com/bachya/smart-home/blob/master/conf/appdaemon/apps/security.py)
+* [Security Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/security.yaml)
+* [Security Managers and Automations](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/security.py) (and [accompanying definition](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/security.yaml))
+* [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
 
 ## Dishwasher
 
@@ -31,8 +32,9 @@ This card shows us whether the dishwasher is running and how much power it's dra
 
 **Relevant Items:**
 
-* [Dishwasher Package](https://github.com/bachya/smart-home/blob/master/conf/home-assistant/conf/packages/dishwasher.yaml)
-* [Appliances and Appliance Automations](https://github.com/bachya/smart-home/blob/master/conf/appdaemon/apps/appliances.py)
+* [Dishwasher Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/dishwasher.yaml)
+* [Dishwasher App and Automations](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/washer_dryer.pyy) (and [accompanying definition](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/dishwasher.yaml))
+* [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
 
 ## Indoor Climate
 
@@ -42,8 +44,9 @@ This card gives us complete control and visibility over our Nest thermostat.
 
 **Relevant Items:**
 
-* [Climate Package](https://github.com/bachya/smart-home/blob/master/conf/home-assistant/conf/packages/climate.yaml)
-* [Climate Manager and Automations](https://github.com/bachya/smart-home/blob/master/conf/appdaemon/apps/climate.py)
+* [Climate Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/climate.yaml)
+* [Climate Manager and Automations](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/climate.py) (and [accompanying definition](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/climate.yaml))
+* [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
 
 ## Security System
 
@@ -53,8 +56,9 @@ This card gives us control over our SimpliSafe security system, as well as the a
 
 **Relevant Items:**
 
-* [Security Package](https://github.com/bachya/smart-home/blob/master/conf/home-assistant/conf/packages/security.yaml)
-* [Security Manager and Automations](https://github.com/bachya/smart-home/blob/master/conf/appdaemon/apps/security.py)
+* [Security Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/security.yaml)
+* [Security Manager and Automations](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/security.py) (and [accompanying definition](https://github.com/bachya/smart-home/blob/master/appdaemon/settings/apps/security.yaml))
+* [UI](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/ui-lovelace.yaml)
 
 ## Kitchen Camera
 
@@ -64,4 +68,4 @@ We put a Yi Home 1080p Camera on top of our refrigerator to get complete coverag
 
 **Relevant Items:**
 
-* [Security Package](https://github.com/bachya/smart-home/blob/master/conf/home-assistant/conf/packages/security.yaml)
+* [Cameras Package](https://github.com/bachya/smart-home/blob/master/home-assistant/settings/conf/packages/cameras.yaml)

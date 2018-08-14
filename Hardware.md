@@ -74,6 +74,7 @@ How these containers are built, interact with one another, etc. can be found in 
 * [GE Z-Wave Plus Smart Switches (x6)](https://www.amazon.com/gp/product/B01M1AHC3R/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [IOGEAR Bluetooth 4.0 USB Micro Adapter](https://www.amazon.com/gp/product/B007GFX0PY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 * [Logitech Harmony Hub](https://www.amazon.com/gp/product/B079FYG5TC/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+* [Nest Hello Doorbell](https://nest.com/doorbell/nest-hello/overview/)
 * [Nest Learning Thermostat](https://www.amazon.com/Nest-Thermostat-Temperature-Stainless-Generation/dp/B0131RG6VK/ref=sr_1_3?s=hi&ie=UTF8&qid=1526513546&sr=1-3&keywords=nest+thermostat)
 * [RainMachine Touch HD-12 Irrigation Controller](https://www.amazon.com/RainMachine-HD-12-Independent-Irrigation-Controller/dp/B00CT5PNBU)
 * [Remotec Zwave Dry Contact Fixture Module](https://www.amazon.com/gp/product/B00913ATFI/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) (smart fireplace)
