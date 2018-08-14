@@ -12,8 +12,8 @@
 - [Front Door](Front-Door)
 - [Garage](Garage)
 - [Guest Bedroom](Guest-Bedroom)
-- Living Room
 - [Kitchen](Kitchen)
+- Living Room
 - [Master Bedroom](Master-Bedroom)
 - Office
 - Outdoors
